@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="150dp">
+
+    <!-- CONTENEDOR DEL COHETE + FUEGO -->
+    <FrameLayout
+        android:id="@+id/rocketContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="416dp">
+
+
+        <!-- Fuego debajo del cohete (posición libre) -->
+
+        <ImageView
+            android:id="@+id/rocketView"
+            android:layout_width="103dp"
+            android:layout_height="199dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/rocketdrawable" />
+
+        <ImageView
+            android:id="@+id/fireAnim"
+            android:layout_width="38dp"
+            android:layout_height="67dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="97dp"
+            android:background="@drawable/animation" />
+
+    </FrameLayout>
+
+</FrameLayout>
